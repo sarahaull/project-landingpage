@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cake Bakery</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .font-brush {
+      font-family: 'Brush Script MT', cursive;
+    }
+  </style>
+</head>
+
+<body class="font-sans bg-white text-gray-800">
+
+  <!-- Header -->
+  <header class="sticky top-0 z-10 bg-[#750E21] shadow-md flex justify-between items-center px-12 py-4">
+    <div class="text-white font-brush text-3xl">Cake Bakery</div>
+    <nav>
+     <ul class="flex gap-5 font-medium">
+       <li><a href="#" class="text-white hover:text-white transition">Main</a></li>
+        <li><a href="#" class="text-white hover:text-white transition">Catalog</a></li>
+  <li><a href="#" class="text-white hover:text-white transition">About us</a></li>
+  <li><a href="#" class="text-white hover:text-white transition">Special offer</a></li>
+  <li><a href="#" class="text-white hover:text-white transition">Reviews</a></li>
+  <li><a href="#" class="text-white hover:text-white transition">Contacts</a></li>
+</ul>
+
+    </nav>
+    <div class="text-sm text-white">📞 +62 881 025 387 767</div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative h-[90vh] flex flex-col justify-center items-center text-center bg-cover bg-center"
+    style="background-image: url('https://www.foodandwine.com/thmb/cUck29eCdcIEjx_r5Q5ReugKoNM=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/Fraiser-cake-FT-RECIPES0624-e9972b38ccb54d3ca8edbbb9a5bb1642.jpeg');">
+    
+    <div class="absolute inset-0 bg-white/60"></div>
+    <div class="relative z-10">
+      <h1 class="text-6xl font-brush text-[#750E21] drop-shadow-lg mb-6 leading-tight">
+        Delicious cakes <br> to order
+      </h1>
+      <button class="mt-4 px-8 py-3 rounded-full border-2 border-[#C30052] text-[#C30052] font-semibold
+        hover:bg-[#C30052] hover:text-white transition">
+        Choose a cake
+      </button>
+    </div>
+  </section>
+
+  <!-- Cake Product Section -->
+  <section class="py-20 text-center px-6">
+    <h2 class="text-[#750E21] font-bold text-3xl">JUST LOOK AT THESE CAKES</h2>
+
+    <div class="flex justify-center gap-8 mt-6 text-gray-500 font-semibold">
+      <a href="#" class="hover:text-[#C30052]">Strawberry</a>
+      <a href="#" class="hover:text-[#C30052]">Blueberry</a>
+      <a href="#" class="hover:text-[#C30052]">Raspberry</a>
+      <a href="#" class="hover:text-[#C30052]">Chocolate</a>
+    </div>
+
+    <div class="max-w-6xl mx-auto mt-12 grid grid-cols-1 md:grid-cols-3 gap-10">
+      
+      <!-- Card -->
+      <div class="shadow-lg p-6 rounded-xl hover:shadow-xl transition">
+        <img src="img/chocolate_cheesecake_slice_in_white_plate_isolated_on_transparent_background_cake_slice-removebg-preview.png" class="mx-auto h-52 object-contain" alt="">
+        <h3 class="font-bold mt-3">Choco Cake</h3>
+        <p class="text-sm text-gray-600 mt-2">Fresh Chocolate with soft sweet cheesecake.</p>
+        <p class="mt-4 font-bold text-lg">2500 K.</p>
+        <button class="mt-5 w-full py-2 bg-gradient-to-r from-[#750E21] to-pink-500 text-white rounded-full 
+          hover:scale-105 transition font-semibold">
+          Buy
+        </button>
+      </div>
+
+      <div class="shadow-lg p-6 rounded-xl hover:shadow-xl transition">
+        <img src="img/Download_premium_png_of_PNG_Cherry-topped_red_velvet_cupcake_by_Pinn_about_red_velvet_cake__dessert__birthday_cupcake__sweet_vintage__and_cherry_png_15297127-removebg-preview.png" class="mx-auto h-52 object-contain" alt="">
+        <h3 class="font-bold mt-3">cherry Cup Cake</h3>
+        <p class="text-sm text-gray-600 mt-2">Creamy Cherry cheesecake with fresh topping.</p>
+        <p class="mt-4 font-bold text-lg">2500 K.</p>
+        <button class="mt-5 w-full py-2 bg-gradient-to-r from-[#750E21] to-pink-500 text-white rounded-full 
+          hover:scale-105 transition font-semibold">
+          Buy
+        </button>
+      </div>
+
+      <div class="shadow-lg p-6 rounded-xl hover:shadow-xl transition">
+        <img src="img/Download_free_png_of_PNG_Delicious_strawberry_cream_cake_slice_by_Ning_about_cake_slice__cake__strawberry_cake__dessert__and_pink_15192515-removebg-preview.png" class="mx-auto h-52 object-contain" alt="">
+        <h3 class="font-bold mt-3">Strawberry Cake</h3>
+        <p class="text-sm text-gray-600 mt-2">Strawberry mousse with vanilla biscuit layer.</p>
+        <p class="mt-4 font-bold text-lg">2500 K.</p>
+        <button class="mt-5 w-full py-2 bg-gradient-to-r from-[#750E21] to-pink-500 text-white rounded-full 
+          hover:scale-105 transition font-semibold">
+          Buy
+        </button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Service Section -->
+  <section class="bg-white py-20 text-center px-6">
+    <h2 class="text-[#750E21] font-brush text-4xl mb-4">Cofetaria Marabou</h2>
+    <p class="text-gray-600 max-w-3xl mx-auto">
+      We bake premium cakes to make your celebration delicious & memorable.
+    </p>
+
+    <div class="mt-12 grid grid-cols-1 md:grid-cols-4 gap-10 max-w-6xl mx-auto">
+      <div>
+        <i class="text-5xl text-pink-500">🚚</i>
+        <h3 class="text-[#750E21] font-bold mt-3">Delivery</h3>
+        <p class="text-gray-600 text-sm">Fast & safe transport for your cakes.</p>
+      </div>
+      <div>
+        <i class="text-5xl text-pink-500">🎁</i>
+        <h3 class="text-[#750E21] font-bold mt-3">Packaging</h3>
+        <p class="text-gray-600 text-sm">Premium protective packaging.</p>
+      </div>
+      <div>
+        <i class="text-5xl text-pink-500">👍</i>
+        <h3 class="text-[#750E21] font-bold mt-3">Quality</h3>
+        <p class="text-gray-600 text-sm">Best ingredients & fresh daily.</p>
+      </div>
+      <div>
+        <i class="text-5xl text-pink-500">⏰</i>
+        <h3 class="text-[#750E21] font-bold mt-3">Schedule</h3>
+        <p class="text-gray-600 text-sm">Mon–Sat / 09.00 – 21.00</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-[#3A001E] text-white py-14 px-10">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-10 max-w-6xl mx-auto">
+
+      <div>
+        <h4 class="font-bold mb-3 text-pink-300">Surprise</h4>
+        <p class="text-sm text-gray-200 leading-relaxed">
+          Create magical moments with our artistic cakes <br>
+          made with love & elegance for your celebration.
+        </p>
+      </div>
+
+      <div>
+        <h4 class="font-bold mb-3 text-pink-300">Contact</h4>
+        <p class="text-sm">Cake Street No.11</p>
+        <p class="text-sm">Tel: +62881-025-387-767</p>
+        <p class="text-sm">Email: info@cakebakery.com</p>
+      </div>
+
+      <div>
+        <h4 class="font-bold mb-3 text-pink-300">Order Now</h4>
+        <form class="flex flex-col gap-2">
+          <input type="text" placeholder="Name"
+            class="p-2 rounded bg-white/10 border border-white/30 placeholder-gray-300 focus:outline-none">
+          <input type="text" placeholder="Phone"
+            class="p-2 rounded bg-white/10 border border-white/30 placeholder-gray-300 focus:outline-none">
+          <button class="mt-2 py-2 bg-gradient-to-r from-[#750E21] to-pink-600 rounded text-white font-semibold hover:scale-105 transition">
+            Submit
+          </button>
+        </form>
+      </div>
+
+    </div>
+  </footer>
+
+</body>
+</html>
